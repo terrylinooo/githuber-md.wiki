@@ -1,5 +1,3 @@
-# WP Githuber MD
-
 ![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/wp-githuber-md-cover.png)
 
 An all-in-on [WordPress Markdown Plugin](https://terryl.in/en/repository/wordpress-markdown-plugin-githuber-md/) provides a variety of features such as Markdown editor, live-preivew, image-paste, HTML-to-Markdown helper, and more..
