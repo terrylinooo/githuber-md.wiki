@@ -1,6 +1,6 @@
 # WP Githuber MD
 
-![Screenshot](./assets/images/wp-githuber-md-cover.png)
+![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/wp-githuber-md-cover.png)
 
 An all-in-on [WordPress Markdown Plugin](https://terryl.in/en/repository/wordpress-markdown-plugin-githuber-md/) provides a variety of features such as Markdown editor, live-preivew, image-paste, HTML-to-Markdown helper, and more..
 
@@ -19,15 +19,15 @@ For example, if you enabled `syntax highlight`, you have to update your post aga
 
 The demo shows you the following steps:
 
-![Screenshot](./assets/images/screenshot-1.gif)
+![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-1.gif)
 
 1. Convert HTML to Markdown by using `HTML to Markdown` tool.
 
-![Screenshot](./assets/images/screenshot-2.gif)
+![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-2.gif)
 
 2. Cut up a selection area of an image and copy it from Photoshop, then paste it to Markdown Editor.
 
-![Screenshot](./assets/images/screenshot-3.gif)
+![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-3.gif)
 
 3. Click "Update" button to save Markdown to `post_content_filtered` and save HTML to `post_content` (it is what you will see in result). 
 4. View the result.
