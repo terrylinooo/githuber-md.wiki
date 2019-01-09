@@ -2,7 +2,7 @@
 ### HTML
 ```
 <pre>
-    <code class="language=php">
+    <code class="language-php">
     echo "Hello, world!";
     echo "This is an example."
     </code>
