@@ -55,3 +55,13 @@
 
 * Bug fix - issue #3 - Thank to @wojciehm for reporting this issue.
 * Display a notice if  user's PHP version does not meet the minimum requirement.
+
+1.5.0
+
+* Detect Jetpack Markdown module.
+
+1.5.2
+
+* Fix bug: Inserting image not working. (issue #6)
+* Support KaTex inline. (feature request #7)
+* Add custom Markdown syntax block for HTML 5 `figure` (feature request #8)
