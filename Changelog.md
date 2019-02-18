@@ -68,5 +68,6 @@
 
 1.6.0
 
-* Support cusotm post types.
-* Add `Enable Markdown` option beside editor.
+* Enable / disable Markdown for single post.
+* Support Gutenberg editor.
+* Support custom post types.
