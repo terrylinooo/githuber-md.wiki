@@ -1,103 +1,50 @@
-![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/wp-githuber-md-cover.png)
+![Githuber MD](https://github.com/terrylinooo/githuber-md/raw/2.x/assets/images/readme/cover.png)
 
-An all-in-on [WordPress Markdown Plugin](https://terryl.in/en/repository/wordpress-markdown-plugin-githuber-md/) provides a variety of features such as Markdown editor, live-preivew, image-paste, HTML-to-Markdown helper, and more..
+Githuber MD lets you write WordPress posts and pages in Markdown. It replaces the classic editor's text box with a Markdown editor (CodeMirror 6) and a live preview. On your site it adds code highlighting, math, diagrams, emoji and a table of contents.
 
+Every library ships with the plugin. Neither the editor nor your site loads anything from another server.
+
+The full documentation is in the [README](https://github.com/terrylinooo/githuber-md/tree/2.x#readme).
 
 ## How it works
 
-1. WP Githuber MD will save your Markdown content into `wp_posts`.`post_content_filtered`.
-2. Parse the Markdown to HTML, save the parsed HTML content into `wp_posts`.`post_content`.
+1. Your Markdown is saved in `wp_posts.post_content_filtered`.
+2. When you save, the Markdown is converted to HTML and saved in `wp_posts.post_content`. That HTML is what visitors, feeds and other plugins see.
+3. On your site, one small script checks each page and loads only the libraries it needs. A post saved before you turned a feature on gets that feature too, without being saved again.
 
-This plugin will detect your Markdown content and decide what scripts will be loaded, to avoid loading unnecessary scripts.
-For example, if you enabled `syntax highlight`, you have to update your post again to take effects.
+## Requirements
 
-## Demo
-
-### GIF animation
-
-The demo shows you the following steps:
-
-![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-1.gif)
-
-1. Convert HTML to Markdown by using `HTML to Markdown` tool.
-
-![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-2.gif)
-
-2. Cut up a selection area of an image and copy it from Photoshop, then paste it to Markdown Editor.
-
-![Screenshot](https://github.com/terrylinooo/githuber-md/raw/master/assets/images/screenshot-3.gif)
-
-3. Click "Update" button to save Markdown to `post_content_filtered` and save HTML to `post_content` (it is what you will see in result). 
-4. View the result.
-
-### Video
-
-https://youtu.be/it1noNCTXa4
-
-## Requirement
-
-* PHP version > 5.3
-* WordPress version > 4.0
-* Tested up to 5.0.2
+* WordPress 6.7 or later (tested up to 7.1)
+* PHP 7.4 or later
 
 ## Download
 
-| source | download | 
-| --- | --- | 
-| WordPress | https://wordpress.org/plugins/wp-githuber-md |
-| GitHub repository | https://github.com/terrylinooo/githuber-md/releases | 
-| PHP Composer | `composer create-project terrylinooo/githuber-md wp-githuber-md` |
+| Source | Download |
+| --- | --- |
+| WordPress.org | https://wordpress.org/plugins/wp-githuber-md |
+| GitHub releases | https://github.com/terrylinooo/githuber-md/releases |
 
 ## Installation
 
-1. Upload the plugin files to the `/wp-content/plugins/wp-githuber-md` directory, or install the plugin through the WordPress plugins screen directly.
-2. Activate the plugin through the `Plugins` screen in WordPress.
-3. Go to the `WP Githuber MD` menu in Plugins and set your Markdown options.
+1. Install the plugin from the Plugins screen, or upload the `wp-githuber-md` folder to `/wp-content/plugins/`.
+2. Activate it on the Plugins screen.
+3. Go to Githuber MD > Dashboard to turn features on, and to Githuber MD > Settings to adjust them.
 
-## Suggestions
+![The editor in split mode](https://github.com/terrylinooo/githuber-md/raw/2.x/assets/images/readme/editor.png)
 
-The better situation to use this plugin is you just started a new blog.
+## Pages
 
-If you're planning to use this plugin in an existing blog, be sure to:
+* [[Changelog]]
+* [[Code languages for syntax highlighting|HTML Code Language for Syntax Highlighting]]
+* [[Translations]]
+* [[Known issues|Known Issues]]
 
-- Turn off other Markdown plugins, because the similar plugins might do the same things when submitting your posts, may have some syntax conversion issues between Markdown and HTML.
-- My personal suggestion is to turn off `revision` and `auto-save`, there are options in setting page.
+## More from the author
 
-## Features
+**[Chess Manor](https://chessmanor.com/en/)**: Play chess in your browser against the computer at four levels, from beginner to master, or with a friend by link. Paste a PGN or FEN to get a review of the whole game, with each mistake explained in plain words. Lessons cover the rules, openings, tactics, checkmates and endgames, plus puzzles. Free, with no sign-up.
 
-* All-in-one Markdown Editor.
-* Live preivew.
-* [HTML-to-Markdown helper](https://terryl.in/en/githuber-md-html2markdown/).
-* [Image copy & paste](https://terryl.in/en/githuber-md-image-paste/). (support uploading to Imgur)
-* Syntax highlight.
-* [Flow chart](https://terryl.in/en/githuber-md-flow-chart/).
-* [KaTex](https://terryl.in/en/githuber-md-katex/).
-* [Sequence diagram](https://terryl.in/en/githuber-md-sequence-diagrams/). (Known issue #1)
-* [Mermaid](https://terryl.in/en/githuber-md-mermaid/).
-* Github flavored Markdown task list.
-* Markdown extra...
+**[PCDIY](https://pcdiy.com/)**: Hundreds of free tools that run in your browser: run Python, JavaScript or PHP, format JSON, test a regex, compress images and video, merge or sign a PDF, look up DNS, and more. File tools run on your own device, so your files are never uploaded. No sign-up, no watermark.
 
-## Sceenshots
-
-|  | thumbnail | screenshot | description |
-| --- | --- | --- | --- |
-| Image copy & paste | ![Image copy & paste](https://i.imgur.com/gX4buPZ.gif) | [view](https://i.imgur.com/FObsHBG.gif) | Uplaoding images becomes much more eaiser, just copy and paste, then done. You can upload to your `upload` folder or host your images to `Imgur.com`. |
-| HTML to Markdown | ![HTML-to-Markdown helper](https://i.imgur.com/P5bOKn8.gif) |[view](https://i.imgur.com/DmLhnXM.gif) | Convert your old posts into Markdown by using HTML-to-Markdown helper that beside the Editor. |
-| Syntax Highlighing | ![Syntax Highlighing](https://i.imgur.com/sJclXdRm.png)  |[view](https://i.imgur.com/sJclXdR.gif) | Use Google `prettify.js` for the Editor's live-preview pane, and use `prism.js` for the fontend pages. You can choose your favorite theme for syntax hgihlighing. |
-| Mermaid | ![Module: Mermaid](https://i.imgur.com/6dfCQT6m.png) | [view](https://i.imgur.com/6dfCQT6.gif) | Mermaid is a Markdownish syntax for generating flowcharts, sequence diagrams, class diagrams, gantt charts and git graphs.
-| KaTex | ![Module: Katex](https://i.imgur.com/ZWUaNNOm.png) | [view](https://i.imgur.com/ZWUaNNO.gif) | KaTex is a fast, easy-to-use JavaScript library for TeX math rendering on the web. |
-| Flow Chart | ![Module: Flow Chart](https://i.imgur.com/3ZQRuwQm.png) | [view](https://i.imgur.com/3ZQRuwQ.gif) | Draws simple SVG flow chart diagrams from textual representation of the diagram. |
-| Sequence Diagram | ![Module: Sequence diagram](https://i.imgur.com/P7ymz9am.png) | [view](https://i.imgur.com/P7ymz9a.gif) | Turns Text Into Vector UML sequence diagrams. |
-| Setting Page 1 | ![Setting page 1](https://i.imgur.com/0yhHBhLm.png) | [view](https://i.imgur.com/0yhHBhL.gif) | Markdown settings. |
-| Setting page 2 | ![Setting page 2](https://i.imgur.com/Va8z7Jgm.png) | [view](https://i.imgur.com/Va8z7Jg.gif) | Modules settings. |
-
-
-### Notes
-
-- [Changelog](https://github.com/terrylinooo/githuber-md/wiki/Changelog) 
-- [Translations](https://github.com/terrylinooo/githuber-md/wiki/Translations)
-- [Known issues](https://github.com/terrylinooo/githuber-md/wiki/Known-Issues)
-
-### License
+## License
 
 GPLv3 or later
