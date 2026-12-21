@@ -41,9 +41,9 @@ The full documentation is in the [README](https://github.com/terrylinooo/githube
 
 ## More from the author
 
-**[Chess Manor](https://chessmanor.com/en/)**: Play chess in your browser against the computer at four levels, from beginner to master, or with a friend by link. Paste a PGN or FEN to get a review of the whole game, with each mistake explained in plain words. Lessons cover the rules, openings, tactics, checkmates and endgames, plus puzzles. Free, with no sign-up.
+**Chess Manor**: [Play chess online](https://chessmanor.com/en/) against the computer at four levels, from beginner to master, or with a friend by link. Paste a PGN or FEN into the [chess analysis board](https://chessmanor.com/en/analysis) to get a review of the whole game, with each mistake explained in plain words. Lessons cover [how to play chess](https://chessmanor.com/en/guide/), openings such as the [Italian Game](https://chessmanor.com/en/openings/italian), tactics such as the [fork](https://chessmanor.com/en/tactics/fork), checkmates and endgames. Free, with no sign-up.
 
-**[PCDIY](https://pcdiy.com/)**: Hundreds of free tools that run in your browser: run Python, JavaScript or PHP, format JSON, test a regex, compress images and video, merge or sign a PDF, look up DNS, and more. File tools run on your own device, so your files are never uploaded. No sign-up, no watermark.
+**PCDIY**: [Free online tools](https://pcdiy.com/) that run in your browser. [Run Python online](https://pcdiy.com/en/python), tidy data with the [JSON formatter](https://pcdiy.com/en/json-formatter), shrink pictures with the [image compressor](https://pcdiy.com/en/image-compressor), [sign a PDF](https://pcdiy.com/en/sign-pdf), or run a [DNS lookup](https://pcdiy.com/en/dns-lookup). File tools run on your own device, so your files are never uploaded. No sign-up, no watermark.
 
 ## License
 
